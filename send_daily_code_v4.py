@@ -26,6 +26,8 @@ Designed for:
 
 Format!
 ACTIVATION_DATE = 2026-08-01
+ACTIVATION_DATE = 2026-11-01
+
 =========================================================
 """
 

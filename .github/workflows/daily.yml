@@ -1,20 +1,17 @@
 name: HGsons Daily Security Bot
 
 on:
-
   schedule:
-    - cron: '1 21 * * *'
+    - cron: '0 1 * * *'
+      timezone: 'Europe/Vienna'
 
   workflow_dispatch:
 
 jobs:
-
   run-security-bot:
-
     runs-on: ubuntu-latest
 
     steps:
-
       - name: Checkout Repository
         uses: actions/checkout@v4
 
@@ -34,5 +31,4 @@ jobs:
           CHAOS_MULTIPLIER: ${{ secrets.CHAOS_MULTIPLIER }}
           ACTIVATION_DATE: ${{ secrets.ACTIVATION_DATE }}
           PERMANENT_PASSWORD: ${{ secrets.PERMANENT_PASSWORD }}
-
         run: python send_daily_code_v4.py

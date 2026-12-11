@@ -2,8 +2,7 @@ name: HGsons Daily Security Bot
 
 on:
   schedule:
-    - cron: '0 1 * * *'
-      timezone: 'Europe/Vienna'
+    - cron: '0 0 * * *'
 
   workflow_dispatch:
 
